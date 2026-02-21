@@ -164,6 +164,18 @@ AIOS_DEBUG=false
 SYNKRA_API_TOKEN=your-synkra-token
 ```
 
+### Anthropic File Upload (optional)
+
+To upload a file to the Anthropic Files API (beta) and get a file ID for use in the Messages API:
+
+```bash
+npm run upload:anthropic-file -- ./path/to/document.pdf
+# Optional: specify MIME type
+npm run upload:anthropic-file -- ./document.pdf application/pdf
+```
+
+Requires `ANTHROPIC_API_KEY` in your environment or `.env`. Output is the file ID.
+
 ### Step 3: Verify Installation
 
 ```bash
